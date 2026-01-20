@@ -1,0 +1,65 @@
+:root {
+  --sand-yellow: #F0E491;
+  --sage-green: #BBC863;
+  --moss-green: #658C58;
+  --deep-forest: #31694E;
+}
+
+.bg-forest { background-color: var(--deep-forest) !important; color: white; }
+.bg-sand { background-color: var(--sand-yellow) !important; }
+.text-moss { color: var(--moss-green); }
+
+#hero-section {
+  background-color: var(--sand-yellow);
+  color: var(--deep-forest);
+}
+
+.card-title {
+  color: var(--deep-forest);
+}
+
+.btn-custom {
+  background-color: var(--moss-green);
+  color: white;
+  border: none;
+}
+
+.btn-custom:hover {
+  background-color: var(--deep-forest);
+  color: white;
+}
+
+#landing {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                      url('./images/background.jpg');
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+    min-height: 70vh;            
+    display: flex;
+    align-items: center;
+}
+
+#title {
+    color: #F0E491; /* Using your Sand Yellow color for the text */
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Adds a shadow to make text pop */
+}
+
+/* Make the carousel images consistent in height */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover; /* Prevents stretching, crops to fit */
+}
+
+/* Custom button hover effect using your Forest Green */
+.carousel-text .btn:hover {
+    background-color: #31694E !important;
+    transition: 0.3s ease;
+}
+
+/* Adds a nice frame to the carousel */
+.carousel {
+    border: 8px solid white;
+}
